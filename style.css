@@ -1,11 +1,19 @@
-body {
-    background-color: rgb(230, 189, 157); 
-    color:  rgb(0, 0, 0);
-    font-family: 'Courier New', Courier, monospace;
-    text-align: center;
-    margin-left:50px;
-    margin-right:50px;
-    margin-top:50px;
-    margin-bottom:50p
+*  {
+    background-color: gray;
 
 }
+h1{
+    color: rgb(137, 138, 146);
+    background-color: rgb(83, 81, 81);
+    margin-top: 75px;
+    border: 10px  dashed; border-color: rgb(95, 93, 93);
+    text-align: center;
+    border-radius: 250px 650px;
+    
+}
+#conteudo{
+    color: white;
+    text-align: center;
+    
+}
+ 
